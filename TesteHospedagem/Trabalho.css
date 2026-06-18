@@ -1,0 +1,172 @@
+/*Tudo que for ".light" é para a troca de tema */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+    height: 90px;
+}
+
+header h1{
+    color: black;
+    font-family: "Oswald", sans-serif;
+}
+
+.trilho{
+    background-color: #4d4d4d;
+    width: 74px;
+    height: 40px;
+    border-radius: 150px;
+    position: relative;
+    cursor: pointer;
+}
+
+.indicador{
+    width: 37px;
+    height: 40px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    transform: scale(.9);
+    left: 0;
+    transition: 0.5s;
+}
+
+.trilho.light .indicador{
+    left: 37px;
+    background-color: white;
+}
+
+h2{
+    background-color: rgb(73, 45, 45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(3, 255, 3);
+    font-family: "Outfit", sans-serif;
+    height: 90px;
+    font-size: 40px;
+    margin-bottom: 100px;
+}
+
+body{
+    transition: 0.5s;
+}
+
+body.light{
+    background-color: black;
+    transition: 0.5s;
+}
+
+
+h1.light{
+    color: white;
+    transition: 0.5s;
+}
+
+.container-slider{
+    display: flex;
+    width: 100%;
+    min-width: 100vh;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.container-imags{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    height: 100px;
+}
+.slider{
+    opacity: 0;
+    transition: opacity .2s;
+    position: absolute;
+    width: 200px;
+    border-radius: 12px;
+    border-color: black;
+    border: solid 2px;
+}
+
+.on{
+    opacity: 1;
+}
+
+#prev-button, #next-button{
+    width: 30px;
+    height: 30px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+
+#seta{
+    background-color: rgb(43, 95, 36);
+    border: 1px solid rgb(117, 230, 12);
+    border-radius: 10px;
+    color: rgb(117, 230, 12);   
+    font-size: 25px;
+}
+
+.aviso{
+    background-color: rgb(43, 95, 36);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    font-size: 30px;
+}
+
+.light{
+    color: rgb(255, 255, 255);
+    transition: 0.5s;
+}
+
+.quest {
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.quest .light{
+    color: rgb(255, 255, 255);
+    transition: 0.5s;
+}
+.question {
+    margin: 15px;
+}
+.qst{
+    
+    width: 200px;
+    height: 100px;
+    border-radius: 200px;
+    background-color: transparent;
+}
+
+
+.but{
+    display: flex;
+    flex-direction: column;
+    margin: 8px;
+}
+
+#meuCalculo{
+    height: 50px;
+    border-radius: 12px;
+    background-color: pink;
+}

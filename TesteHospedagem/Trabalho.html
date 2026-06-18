@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho</title>
+    <link rel="stylesheet" href="Trabalho.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jersey+25&family=Konkhmer+Sleokchher&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <h1>Mundo do futebas</h1>
+
+        <div class="trilho" id="trilho">
+            <div class="indicador">
+            </div>
+        </div>
+
+    </header>
+
+    <h2>Os goats do esporte</h2>
+
+    <div class="container-slider">
+        <button id="prev-button">
+            <p id="seta"> <</p>
+        </button>
+        <div class="container-imags">
+            <img src="/img/pele.jpg" alt="" class="slider ">
+            <img src="/img/Neymar Jr.jpg" alt="" class="slider on">
+            <img src="/img/Cristiano Ronaldo Portugal 🇵🇹.jpg" alt="" class="slider ">
+            <img src="/img/05 goles en 06 partidos disputados en este Mundial….jpg" alt="" class="slider ">
+            <img src="/img/Tschutti Heftli 2018 Contest _Ho visto Maradona_ - Josè Sala.jpg" alt="" class="slider ">
+        </div>
+
+        <button id="next-button">
+            <p id="seta">></p>
+        </button>
+    </div>
+
+    <div class="aviso">
+        <p id="text"> Questionario sobre futebol abaixo</p>
+    </div>
+
+    <div class="quest" id="quest">
+            <div class="question" >
+                <label>1. Qual jogador é conhecido por ter feito um gol de mão?</label><br>
+                <input type="radio" name="q1" value="1">Maradona<br>
+                <input type="radio" name="q1" value="0">Neymar<br>
+                <input type="radio" name="q1" value="0">Pelé<br>
+            </div>
+
+            <div class="question">
+                <label>2. Qual jogador é conhecido por ter feito 1000 gols?</label><br>
+                <input type="radio" name="q2" value="1">Pelé<br>
+                <input type="radio" name="q2" value="0">Neymar<br>
+                <input type="radio" name="q2" value="0">Messi<br>
+            </div>
+
+            <div class="question">
+                <label>3. Qual seleção tem mais titulo de copa do mundo?</label><br>
+                <input type="radio" name="q3" value="0">Alemanha<br>
+                <input type="radio" name="q3" value="1">Brasil<br>
+                <input type="radio" name="q3" value="0">Italia<br>
+            </div>
+
+            <div class="question">
+                <label>4. Qual jogador é conhecido por ser o maior geloador da champions league?</label><br>
+                <input type="radio" name="q4" value="1">Cristiano Ronaldo<br>
+                <input type="radio" name="q4" value="0">Messi<br>
+                <input type="radio" name="q4" value="0">Neymar<br>
+            </div>
+
+            <div class="question">
+                <label>5. Qual jogador tem o pior historico de lesão?</label><br>
+                <input type="radio" name="q5" value="1">Neymar<br>
+                <input type="radio" name="q5" value="0">Maradona<br>
+                <input type="radio" name="q5" value="0">Cristiano Ronaldo<br>
+            </div>
+
+            <button class="qst" onclick="finalizarQuiz()">Veja seu conhecimento futebolistico</button>
+            <p id="resultado"></p>
+        </div>
+
+    <div class="but">
+        <button id="meuCalculo">Clique aqui para fazer seu calculo</button>
+    </div>        
+
+</body>
+<script src="Trabalho.js" defer></script>
+
+</html>
